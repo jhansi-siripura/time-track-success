@@ -10,7 +10,7 @@ export const usePomodoroTimer = () => {
   const { settings } = usePomodoroSettings();
   const { state, dispatch, formatTime } = usePomodoro();
   const { playNotificationSound, requestNotificationPermission } = useAudioNotifications();
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const completedSessionRef = useRef<{ type: SessionType; duration: number; cycle: number } | null>(null);
 
   // Initialize timer with settings

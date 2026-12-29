@@ -22,12 +22,9 @@ const RevisionWidget = ({ dateFilter, onDateFilterChange, onRevisionStatusChange
   const { toast } = useToast();
 
   const revisionOptions = [
-    { value: '1', label: '1 Day ago', days: 1 },
     { value: '3', label: '3 Days ago', days: 3 },
     { value: '7', label: '7 Days ago', days: 7 },
-    { value: '15', label: '15 Days ago', days: 15 },
-    { value: '31', label: '31 Days ago', days: 31 },
-    { value: '63', label: '63 Days ago', days: 63 }
+    { value: '21', label: '21 Days ago', days: 21 }
   ];
 
   // Helper function to format date as (DD-MMM-YYYY)
